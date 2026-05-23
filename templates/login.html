@@ -1,22 +1,20 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Formulario</title>
+    <meta charset="UTF-8">
+    <title>Login</title>
 </head>
 <body>
- <form action="/login" method="post">
-      <label for="email">Correo </label>
-      <input id="email" name="email" type="email" autocomplete="email" required />
 
-      <label for="password">Contrasena</label>
-      <input id="password" name="password" type="password" autocomplete="current-password" required />
+<form action="/login" method="post">
+    <input type="text" name="user" placeholder="Usuario" required>
+    <input type="password" name="password" placeholder="Contrasena" required>
+    <button type="submit">Entrar</button>
+</form>
 
-      <button type="submit">Entrar a formulario</button>
-      {% if error %}
-     <p style="color: red;">{{ error }}</p>
-      {% endif %}
-    </form>
-    
+{% if error %}
+    <p>{{ error }}</p>
+{% endif %}
+
 </body>
+</html>
